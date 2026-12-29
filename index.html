@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منصة المطبّق</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Tajawal,Tahoma,sans-serif;background:#eef3f1;color:#14302b;line-height:1.8}
+header{background:#0f4c43;color:#fff;padding:36px 20px;border-bottom:8px solid #d9a21b}
+main,header div{max-width:620px;margin:auto}
+h1{margin:0;font-size:2.2rem}h2{font-size:1.2rem;margin:28px 0 8px}
+header p{margin:4px 0 0}
+main{padding:8px 20px 40px}
+ul{background:#fff;border-radius:8px;padding:14px 34px 14px 14px}
+a.go{display:block;text-align:center;background:#d9a21b;color:#14302b;font-weight:800;font-size:1.2rem;padding:14px;border-radius:8px;text-decoration:none;margin-top:24px}
+.note{border-right:5px solid #0f4c43;padding-right:12px}
+</style>
+</head>
+<body>
+<header><div><h1>منصة المطبّق</h1><p>وحدة التربية العملية، كلية التربية للعلوم الإنسانية، جامعة كربلاء</p></div></header>
+<main>
+<a class="go" id="form" target="_blank" rel="noopener">افتح الاستمارة</a>
+<h2>ماذا يمكنك أن ترسل؟</h2>
+<ul><li>التقرير الأسبوعي عن المدرسة</li><li>الخطة أو الملف المطلوب منك</li><li>توثيق نشاط</li><li>استفسار للقسم</li></ul>
+<p>يصلك رد المشرف على بريدك الإلكتروني.</p>
+<h2>الخصوصية</h2>
+<p class="note">ملاحظاتك يطلع عليها المشرفون المخولون فقط.</p>
+</main>
+<script>
+// رابط الاستمارة
+var LINK = "https://docs.google.com/forms/d/e/1FAIpQLSc2ylLlGwWZWyWrehJmrHtgWd6yyH__NesJbkJopszmxjzwCw/viewform";
+var a = document.getElementById("form");
+if (LINK) a.href = LINK; else a.textContent = "الاستمارة تفتح قريباً";
+</script>
+</body>
+</html>
